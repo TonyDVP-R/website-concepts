@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tall Order tree care</title>
+<meta name="description" content="Tree removal, trimming, stump grinding and storm work. See a price range for your tree before you call.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Rokkitt:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="index.html"><svg viewBox="0 0 36 40" aria-hidden="true"><path d="M18 1l11 14h-5l8 10H4l8-10H7z"/><path d="M15 25h6v14h-6z"/></svg>Tall Order</a>
+  <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"><a href="services.html">Services and prices</a><a href="storm.html">Storm damage</a><a href="index.html#area">Service area</a></nav>
+  <a class="call" href="tel:+15550168">(555) 0168</a>
+</header>
+<main id="main">
+<section class="hero">
+  <svg class="scene" viewBox="0 0 1440 780" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A tree next to a house, drawn to scale. The slider changes its height.">
+    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ecbea"/><stop offset="1" stop-color="#e4f4f7"/></linearGradient></defs>
+    <rect x="-900" y="-900" width="3300" height="1700" fill="url(#sky)"/>
+    <circle cx="640" cy="130" r="46" fill="#fff6c9"/>
+    <g fill="#fff" opacity=".85"><path d="M690 230q8-30 40-26 14-30 48-18 30-6 36 22 34 0 34 22z"/><path d="M1180 120q6-22 30-20 12-24 40-12 24-4 28 16 26 0 26 16z"/></g>
+    <path d="M-900 640Q-500 500-100 590T560 560T1100 520T1700 590T2400 540V900H-900z" fill="#a5d2c1"/>
+    <path d="M-900 680Q-400 590 100 650T800 620T1500 610T2400 650V900H-900z" fill="#74b491"/>
+    <path d="M-900 700Q200 672 720 690T2400 690V1200H-900z" fill="#3f9a62"/>
+    <path d="M-900 748Q300 716 900 742T2400 734V1200H-900z" fill="#2c7d4c"/>
+    <g id="ruler"></g><g id="house"></g><g id="wires"></g><g id="tree"></g><g id="truck"></g>
+  </svg>
+  <div class="hero-in">
+    <h1>How tall is your tree?</h1>
+    <form id="est" class="est">
+      <label class="lab" for="ft">Height <output id="ft-out" for="ft">70 ft</output></label>
+      <input id="ft" name="ft" type="range" min="10" max="90" step="5" value="70">
+      <p id="ft-hint" class="hint"></p>
+      <fieldset><legend>What do you need?</legend><div class="seg">
+        <label><input type="radio" name="job" value="remove" checked><span>Remove</span></label><label><input type="radio" name="job" value="trim"><span>Trim</span></label><label><input type="radio" name="job" value="stump"><span>Grind stump</span></label></div></fieldset>
+      <fieldset id="near-set"><legend>Where does it stand?</legend><div class="seg">
+        <label><input type="radio" name="near" value="open" checked><span>In the open</span></label><label><input type="radio" name="near" value="house"><span>By a building</span></label><label><input type="radio" name="near" value="wires"><span>By wires</span></label></div></fieldset>
+      <div class="two"><label class="sel" for="kind">Tree type<select id="kind" name="kind"><option value="broad">Broadleaf</option><option value="conifer">Conifer</option></select></label>
+      <label class="tick"><input id="haul" name="haul" type="checkbox" checked>Haul the wood away</label></div>
+      <div class="est-foot"><p aria-live="polite">Likely price<b id="price"></b></p><a id="go" class="btn" href="quote.html">Book a free visit</a></div>
+    </form>
+  </div>
+</section>
+<section class="band">
+  <h2>Four jobs, done by one crew</h2>
+  <div class="jobs">
+    <a href="services.html#remove"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" data-art="remove" aria-hidden="true"></svg><h3>Tree removal</h3><p>Taken down in sections and lowered on ropes, so nothing drops on the lawn.</p><b data-from="remove"></b></a>
+    <a href="services.html#trim"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" data-art="trim" aria-hidden="true"></svg><h3>Trimming</h3><p>More light, less weight over the roof, and a crown that keeps its shape.</p><b data-from="trim"></b></a>
+    <a href="services.html#stump"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" data-art="stump" aria-hidden="true"></svg><h3>Stump grinding</h3><p>Ground out 8 inches deep. You can lay turf over it the same week.</p><b data-from="stump"></b></a>
+    <a href="storm.html"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" data-art="storm" aria-hidden="true"></svg><h3>Storm damage</h3><p>A tree on the roof, the car or the road. The phone is answered at night too.</p><b>Any hour</b></a>
+  </div>
+</section>
+<section class="band day">
+  <h2>What the day looks like</h2>
+  <ol>
+    <li><b>7:30</b><h3>We walk the yard</h3><p>You show us the tree, the pets and anything fragile. The price is fixed in writing before a saw starts.</p></li>
+    <li><b>8:00</b><h3>Mats and ropes go down</h3><p>Boards cover the grass and the driveway. The drop zone is taped off.</p></li>
+    <li><b>8:30</b><h3>The tree comes down in pieces</h3><p>A climber cuts from the top. A 50 ft tree takes about four hours.</p></li>
+    <li><b>1:00</b><h3>The yard is raked</h3><p>Branches are chipped on site. Keep the chips for your garden or we take them.</p></li>
+    <li><b>2:00</b><h3>You check, then you pay</h3><p>Walk around with the crew leader. Payment is due only when you are happy with the yard.</p></li>
+  </ol>
+</section>
+<section class="band area" id="area">
+  <div><h2>Do we come to you?</h2><p>The yard is in Alder Creek. Most jobs are within 40 minutes of it.</p>
+    <form id="zip-form"><label for="zip">Your ZIP code</label><div><input id="zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="28704"><button class="btn">Check</button></div></form>
+    <p id="zip-out" role="status"></p></div>
+  <ul id="towns" aria-label="Towns and drive time"></ul>
+</section>
+<section class="band faq">
+  <h2>Before you book</h2>
+  <div>
+    <details open><summary>Do I need a permit to remove a tree?</summary><p>Some towns ask for one when the trunk is thicker than 12 inches or the tree stands by the street. We check the rule for your address during the visit.</p></details>
+    <details><summary>Who pays if something breaks?</summary><p>We do. Ask to see the insurance certificate before the work starts, from us or from anyone else you hire.</p></details>
+    <details><summary>When is the best time to trim?</summary><p>Late winter for most broadleaf trees, before the buds open. Dead or broken branches can go at any time.</p></details>
+    <details><summary>Can I keep the firewood?</summary><p>Yes. We cut the trunk to 16 inch logs and stack them where you like. It also makes the job cheaper.</p></details>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div>
+    <p class="foot-big">Call before it falls.<a href="tel:+15550168">(555) 0168</a></p>
+    <ul><li><a href="services.html">Services and prices</a></li><li><a href="storm.html">Storm damage</a></li><li><a href="quote.html">Request a visit</a></li></ul>
+    <address>Tall Order Tree Care<br>14 Sawmill Road, Alder Creek<br>Monday to Saturday, 7 am to 6 pm<br><a href="mailto:hello@tallorder.example">hello@tallorder.example</a></address>
+  </div>
+  <p class="note">Concept project. Tall Order is a made-up company, and the prices, towns and phone number are samples.</p>
+</footer>
+<div class="bar"><a href="tel:+15550168">Call now</a><a href="quote.html">Get a price</a></div>
+<script src="js/data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Homes real estate</title>
+<meta name="description" content="Homes for sale by the lake. Set your price and see which houses on the hill light up.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="logo" href="index.html"><svg viewBox="0 0 28 36" aria-hidden="true"><path d="M9 6a5 5 0 0 1 10 0" fill="none" stroke="#10304f" stroke-width="2.500"/><path d="M4 8h20l3 5H1z" fill="#10304f"/><path d="M4 13h20v17H4z" fill="#ffd86b"/><path d="M4 13h3v17H4zM21 13h3v17h-3zM12.700 13h2.600v17h-2.600zM1 30h26v4H1z" fill="#10304f"/></svg>Lantern Homes</a><nav aria-label="Main"><a href="index.html#homes">Buy</a><a href="sell.html">Sell</a><a href="saved.html">Saved <b class="saved-n">0</b></a></nav></header>
+<main id="main">
+<section class="hero"><h1>Find the house with the light on for you</h1><div class="hill"><svg id="hill" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice" role="group" aria-label="A hill by a lake with nine homes for sale"></svg></div></section>
+<form id="find" class="find">
+  <fieldset><legend>Area</legend><div id="areas" class="chips"></div></fieldset>
+  <label for="max">Price <output id="max-out"></output><input id="max" name="max" type="range" min="350000" max="1500000" step="10000" value="1500000"></label>
+  <label for="beds">Bedrooms<select id="beds" name="beds"><option value="0">Any</option><option value="2">2 or more</option><option value="3">3 or more</option><option value="4">4 or more</option></select></label>
+  <label for="sort">Sort by<select id="sort" name="sort"><option value="new">Newest</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="size">Largest</option></select></label>
+  <p id="found" role="status"></p>
+</form>
+<section class="band" id="homes"><h2 id="list-h">Homes for sale</h2><ul id="list" class="cards"></ul></section>
+<section class="band areas"><h2>Four parts of one town</h2><ul id="area-list"></ul></section>
+<section class="band ways"><div><h2>Buying with us</h2><p>You talk to one person from the first visit to the day you get the keys. We show you what is wrong with a house before you fall in love with it: the roof, the damp, the noisy neighbor.</p><a class="btn" href="tel:+15550193">Call (555) 0193</a></div><div><h2>Selling with us</h2><p>The fee is 1.5 percent and it is paid when the house is sold. Photos, floor plan and viewings are part of it.</p><a class="btn" href="sell.html">See what yours could sell for</a></div></section>
+</main>
+<footer class="foot"><div><p class="foot-big">Come and see one with the lights on.</p><ul><li><a href="index.html#homes">Homes for sale</a></li><li><a href="sell.html">Sell with us</a></li><li><a href="saved.html">Saved homes</a></li></ul><address>Lantern Homes<br>2 Ferry Square, Old Harbor<br><a href="tel:+15550193">(555) 0193</a><br><a href="mailto:hello@lantern.example">hello@lantern.example</a></address></div>
+<p class="note">Concept project. Lantern Homes, the town and all listings are made up. Costs are examples, not a loan offer.</p></footer>
+<script src="js/data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

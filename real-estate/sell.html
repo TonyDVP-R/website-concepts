@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sell your home, Lantern Homes</title>
+<meta name="description" content="A rough price for your home and what selling costs.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="logo" href="index.html"><svg viewBox="0 0 28 36" aria-hidden="true"><path d="M9 6a5 5 0 0 1 10 0" fill="none" stroke="#10304f" stroke-width="2.500"/><path d="M4 8h20l3 5H1z" fill="#10304f"/><path d="M4 13h20v17H4z" fill="#ffd86b"/><path d="M4 13h3v17H4zM21 13h3v17h-3zM12.700 13h2.600v17h-2.600zM1 30h26v4H1z" fill="#10304f"/></svg>Lantern Homes</a><nav aria-label="Main"><a href="index.html#homes">Buy</a><a href="sell.html" aria-current=page>Sell</a><a href="saved.html">Saved <b class="saved-n">0</b></a></nav></header>
+<main id="main">
+<section class="sell"><div class="dusk on"><svg id="s-pic" viewBox="0 0 720 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg></div>
+<form id="worth"><h1>What could your home sell for?</h1>
+<label for="w-area">Area<select id="w-area" name="area"></select></label><label for="w-size">Floor area, sq ft<input id="w-size" name="size" type="number" min="300" max="6000" step="10" value="1400"></label><label for="w-state">Condition<select id="w-state" name="state"><option value="0.88">Needs work</option><option value="1" selected>Good</option><option value="1.08">Renovated</option></select></label>
+<div class="out"><p>Likely range<b id="w-out"></b></p><p>Our fee<b id="w-fee"></b></p></div><p class="note">Based on <span id="w-n"></span> for sale in this area, so take it as a first guess. At a 3% fee you would pay <span id="w-usual"></span>.</p></form></section>
+<section class="band steps"><h2>From first call to keys</h2><ol><li><h3>We walk through it together</h3><p>An hour, on a day that suits you. You get a price and a short list of what is worth fixing first.</p><b>Week 1</b></li><li><h3>Photos, plan and listing</h3><p>We shoot in the evening with every lamp on. The listing goes live the next morning.</p><b>Week 2</b></li><li><h3>Viewings</h3><p>We run them, so you can go for a walk. You hear what people said the same day.</p><b>Weeks 3 to 6</b></li><li><h3>Offer and keys</h3><p>We compare the offers with you, line by line, and stay until the keys change hands.</p><b>Weeks 7 to 12</b></li></ol><a class="btn" href="tel:+15550193">Call (555) 0193</a></section>
+</main>
+<footer class="foot"><div><p class="foot-big">Come and see one with the lights on.</p><ul><li><a href="index.html#homes">Homes for sale</a></li><li><a href="sell.html">Sell with us</a></li><li><a href="saved.html">Saved homes</a></li></ul><address>Lantern Homes<br>2 Ferry Square, Old Harbor<br><a href="tel:+15550193">(555) 0193</a><br><a href="mailto:hello@lantern.example">hello@lantern.example</a></address></div>
+<p class="note">Concept project. Lantern Homes, the town and all listings are made up. Costs are examples, not a loan offer.</p></footer>
+<script src="js/data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

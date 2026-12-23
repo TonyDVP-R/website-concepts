@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home for sale, Lantern Homes</title>
+<meta name="description" content="Photos, floor plan, monthly cost and viewing times.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="logo" href="index.html"><svg viewBox="0 0 28 36" aria-hidden="true"><path d="M9 6a5 5 0 0 1 10 0" fill="none" stroke="#10304f" stroke-width="2.500"/><path d="M4 8h20l3 5H1z" fill="#10304f"/><path d="M4 13h20v17H4z" fill="#ffd86b"/><path d="M4 13h3v17H4zM21 13h3v17h-3zM12.700 13h2.600v17h-2.600zM1 30h26v4H1z" fill="#10304f"/></svg>Lantern Homes</a><nav aria-label="Main"><a href="index.html#homes">Buy</a><a href="sell.html">Sell</a><a href="saved.html">Saved <b class="saved-n">0</b></a></nav></header>
+<main id="main">
+<article id="home">
+  <div id="d-hero" class="dusk on"><svg id="d-pic" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+    <fieldset id="time" class="chips"><legend>Time of day</legend><label><input type="radio" name="t" value="morning"><span>Morning</span></label><label><input type="radio" name="t" value="day"><span>Day</span></label><label><input type="radio" name="t" value="dusk on" checked><span>Evening</span></label></fieldset></div>
+  <section class="band d-top"><div><h1 id="d-name"></h1><p id="d-text"></p><ul id="d-has"></ul></div><div><div class="d-price"><p id="d-price"></p><span id="d-heart"></span></div><dl id="d-facts"></dl><a class="btn" href="#visit-h">Book a viewing</a></div></section>
+  <section class="band plan"><div><h2>Floor plan</h2><p id="plan-note"></p><p id="room" role="status"></p></div><svg id="plan" role="group" aria-label="Floor plan. Choose a room to see its size."></svg></section>
+  <section class="band cost"><form id="cost"><h2>What it costs each month</h2>
+      <label for="down">Down payment <output id="down-o"></output><input id="down" name="down" type="range" min="5" max="60" step="5" value="20"></label><label for="rate">Interest rate <output id="rate-o"></output><input id="rate" name="rate" type="range" min="2" max="10" step="0.25" value="6.5"></label>
+      <fieldset class="chips"><legend>Loan length</legend><label><input type="radio" name="years" value="15"><span>15 years</span></label><label><input type="radio" name="years" value="20"><span>20 years</span></label><label><input type="radio" name="years" value="30" checked><span>30 years</span></label></fieldset></form>
+    <div><p class="total"><b id="total"></b>a month</p><div id="split" aria-hidden="true"></div><dl id="split-l"></dl><p class="note">An estimate with property tax at 1.1% a year and insurance at 0.35%. Your bank will give you the real number.</p></div></section>
+  <section class="band visit"><div><h2 id="visit-h">Come and see it</h2><p>A viewing takes about 40 minutes. Bring a tape measure and all your questions.</p></div>
+    <form id="visit" novalidate><fieldset class="days"><legend>Day</legend><div id="v-days"></div></fieldset>
+      <fieldset class="chips"><legend>Time</legend><label><input type="radio" name="time" value="10 am" checked><span>10 am</span></label><label><input type="radio" name="time" value="1 pm"><span>1 pm</span></label><label><input type="radio" name="time" value="4 pm"><span>4 pm</span></label><label><input type="radio" name="time" value="6 pm"><span>6 pm</span></label></fieldset>
+      <div class="fields"><label for="name">Name<input id="name" name="name" autocomplete="name" aria-describedby="name-e"><small id="name-e"></small></label><label for="phone">Phone<input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-e"><small id="phone-e"></small></label></div><button class="btn">Book the viewing</button></form>
+    <div id="v-done" hidden><h2 tabindex="-1">It is in the calendar</h2><p></p><p class="note">Demo site: nothing was sent.</p></div></section>
+  <section class="band"><h2>Close to this price</h2><ul id="more" class="cards"></ul></section>
+</article>
+</main>
+<footer class="foot"><div><p class="foot-big">Come and see one with the lights on.</p><ul><li><a href="index.html#homes">Homes for sale</a></li><li><a href="sell.html">Sell with us</a></li><li><a href="saved.html">Saved homes</a></li></ul><address>Lantern Homes<br>2 Ferry Square, Old Harbor<br><a href="tel:+15550193">(555) 0193</a><br><a href="mailto:hello@lantern.example">hello@lantern.example</a></address></div>
+<p class="note">Concept project. Lantern Homes, the town and all listings are made up. Costs are examples, not a loan offer.</p></footer>
+<script src="js/data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

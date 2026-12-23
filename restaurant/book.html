@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a table, Big Kazan</title>
+<meta name="description" content="Pick a day and a time, hold your plov and get a booking code.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="logo" href="index.html">Big Kazan</a><nav aria-label="Main"><a href="menu.html">Menu</a><a href="index.html#pot-h">The pot</a><a href="index.html#find">Find us</a></nav><a class="btn" href="book.html">Book a table</a></header>
+<main id="main">
+<section id="booking" class="booking">
+  <div><form id="book" novalidate>
+    <h1>Book a table</h1><p id="mode" class="note"></p>
+    <fieldset><legend>How many of you?</legend><div id="party" class="party"></div></fieldset>
+    <fieldset><legend>Which day?</legend><div id="days" class="days"></div></fieldset>
+    <fieldset><legend>What time?</legend><div id="times" aria-live="polite"></div></fieldset>
+    <fieldset class="hold"><legend>Hold some plov?</legend><div class="qty"><button type="button" id="less" aria-label="One plate less">−</button><output id="plov-n">2</output><button type="button" id="more" aria-label="One plate more">+</button></div><p id="plov-note"></p></fieldset>
+    <div class="fields"><label for="name">Name<input id="name" name="name" autocomplete="name" aria-describedby="name-e"><small id="name-e"></small></label><label for="phone">Phone<input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-e"><small id="phone-e"></small></label>
+      <label class="full" for="note">Anything we should know?<input id="note" name="note" maxlength="300" placeholder="High chair, birthday, allergy"></label></div>
+    <p id="err" role="alert"></p>
+  </form>
+  <form id="cancel"><h2>Cancel a booking</h2><label for="code">Code<input id="code" name="code" maxlength="6" autocomplete="off"></label><label for="cphone">Phone<input id="cphone" name="cphone" type="tel"></label><button class="btn line">Cancel it</button><p id="c-out" role="status"></p></form></div>
+  <aside><div class="ikat" data-h="700"></div><div class="s-card"><div id="s-text"></div><button id="send" form="book" class="btn" disabled>Book this table</button></div></aside>
+</section>
+<section id="ticket" class="ticket" hidden><div class="ikat" data-h="900"></div><div class="t-card"><h1 tabindex="-1">See you at the table</h1><p id="t-name"></p><p id="t-when"></p><p id="t-who"></p><p class="t-code">Your code<b id="t-code"></b></p><p>Keep the code. You need it to cancel.</p><a class="btn" href="menu.html">Look at the menu</a></div></section>
+</main>
+<footer class="foot">
+  <div class="ikat" data-h="150"></div>
+  <div class="foot-in"><p class="foot-big">Come hungry, bring people.</p>
+  <ul><li><a href="menu.html">Menu</a></li><li><a href="book.html">Book or cancel</a></li><li><a href="staff.html">Staff sign-in</a></li></ul>
+  <address>48 Orchard Lane<br>Tuesday to Sunday<br>Lunch 12 to 3, dinner 5:30 to 10:30<br><a href="tel:+15550127">(555) 0127</a></address></div>
+  <p class="note">Concept project. Big Kazan is a made-up restaurant, and the address, prices and bookings are samples.</p>
+</footer>
+<script src="js/art.js"></script>
+<script src="js/data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a free visit, Tall Order</title>
+<meta name="description" content="Tell us about the tree, pick a day and get a written price.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Rokkitt:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="no-bar">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="index.html"><svg viewBox="0 0 36 40" aria-hidden="true"><path d="M18 1l11 14h-5l8 10H4l8-10H7z"/><path d="M15 25h6v14h-6z"/></svg>Tall Order</a>
+  <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"><a href="services.html">Services and prices</a><a href="storm.html">Storm damage</a><a href="index.html#area">Service area</a></nav>
+  <a class="call" href="tel:+15550168">(555) 0168</a>
+</header>
+<main id="main">
+<section class="band quote">
+  <div class="q-main">
+    <h1>Book a free visit</h1>
+    <ol class="prog" aria-label="Steps"><li>The tree</li><li>The day</li><li>Your details</li></ol>
+    <form id="quote" novalidate>
+      <div class="step"><h2 tabindex="-1">Tell us about the tree</h2>
+        <fieldset><legend>Job</legend><div class="seg"><label><input type="radio" name="job" value="remove" checked><span>Remove</span></label><label><input type="radio" name="job" value="trim"><span>Trim</span></label><label><input type="radio" name="job" value="stump"><span>Grind stump</span></label></div></fieldset>
+        <label class="lab" for="q-range">Height <output id="q-ft" for="q-range"></output></label><input id="q-range" name="ft" type="range" min="10" max="90" step="5" value="40">
+        <fieldset><legend>Where it stands</legend><div class="seg"><label><input type="radio" name="near" value="open" checked><span>In the open</span></label><label><input type="radio" name="near" value="house"><span>By a building</span></label><label><input type="radio" name="near" value="wires"><span>By wires</span></label></div></fieldset>
+        <label class="tick"><input id="q-haul" name="haul" type="checkbox" checked>Haul the wood away</label>
+        <div class="upl"><input id="photos" type="file" accept="image/*" multiple><label for="photos">Add photos, up to 4</label><div id="thumbs"></div></div>
+      </div>
+      <div class="step" hidden><h2 tabindex="-1">Pick a day</h2>
+        <fieldset><legend>Day</legend><div id="days" class="days"></div></fieldset>
+        <fieldset><legend>Time</legend><div class="seg"><label><input type="radio" name="time" value="morning" checked><span>7 to 10 am</span></label><label><input type="radio" name="time" value="midday"><span>10 am to 2 pm</span></label><label><input type="radio" name="time" value="afternoon"><span>2 to 6 pm</span></label></div></fieldset>
+      </div>
+      <div class="step" hidden><h2 tabindex="-1">How do we reach you?</h2>
+        <div class="fields">
+          <label for="name">Name<input id="name" name="name" autocomplete="name" aria-describedby="name-e"><small id="name-e"></small></label>
+          <label for="phone">Phone<input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-e"><small id="phone-e"></small></label>
+          <label class="full" for="address">Address of the tree<input id="address" name="address" autocomplete="street-address" aria-describedby="address-e"><small id="address-e"></small></label>
+          <label class="full" for="email">Email, if you want the price in writing<input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-e"><small id="email-e"></small></label>
+          <label class="full" for="notes">Anything we should know?<textarea id="notes" name="notes" rows="3" placeholder="Gate code, dog, soft ground"></textarea></label>
+        </div>
+      </div>
+      <div class="btns"><button type="button" id="back" class="btn ghost" hidden>Back</button><button id="next" class="btn">Next</button></div>
+    </form>
+    <div id="done" hidden><h2 tabindex="-1">Thank you, <span id="d-name"></span>. We will see you soon.</h2><p>Your visit is set for <b id="d-when"></b>. The request number is <b id="d-code"></b>.</p><p class="note">This is a demo site, so the request was not sent anywhere.</p><a class="btn" href="index.html">Back to the home page</a></div>
+  </div>
+  <aside><svg viewBox="0 0 280 640" aria-hidden="true" id="s-art"></svg><dl id="s-list"></dl><p class="s-total">Likely price<b id="s-price"></b></p></aside>
+</section>
+</main>
+<footer class="foot">
+  <div>
+    <p class="foot-big">Call before it falls.<a href="tel:+15550168">(555) 0168</a></p>
+    <ul><li><a href="services.html">Services and prices</a></li><li><a href="storm.html">Storm damage</a></li><li><a href="quote.html">Request a visit</a></li></ul>
+    <address>Tall Order Tree Care<br>14 Sawmill Road, Alder Creek<br>Monday to Saturday, 7 am to 6 pm<br><a href="mailto:hello@tallorder.example">hello@tallorder.example</a></address>
+  </div>
+  <p class="note">Concept project. Tall Order is a made-up company, and the prices, towns and phone number are samples.</p>
+</footer>
+<div class="bar"><a href="tel:+15550168">Call now</a><a href="quote.html">Get a price</a></div>
+<script src="js/data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
